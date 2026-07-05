@@ -1,0 +1,21 @@
+{
+  "name": "sarathi-backend",
+  "version": "1.0.0",
+  "description": "Sarathi Multi-Agent Backend",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test src/test/"
+  },
+  "dependencies": {
+    "@google/genai": "^2.10.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "firebase": "^12.15.0",
+    "socket.io": "^4.7.5",
+    "uuid": "^9.0.1"
+  }
+}
